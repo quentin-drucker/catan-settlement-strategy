@@ -143,3 +143,7 @@ results/             summary.md + charts from the 100,000-game run
 site/                website pages, styles, JavaScript, fonts
 docs/                experiments write-up, program structure diagram
 ```
+
+## License
+
+[MIT](LICENSE), by Quentin Drucker and Emmett Manning. The fonts in `site/fonts/` keep their own license (SIL OFL 1.1).
