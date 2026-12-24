@@ -144,6 +144,6 @@ site/                website pages, styles, JavaScript, fonts
 docs/                experiments write-up, program structure diagram
 ```
 
-## License
+## Credits
 
-[MIT](LICENSE), by Quentin Drucker and Emmett Manning. The fonts in `site/fonts/` keep their own license (SIL OFL 1.1).
+By Quentin Drucker and Emmett Manning. The fonts in `site/fonts/` keep their own license (SIL OFL 1.1).
